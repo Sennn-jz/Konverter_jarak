@@ -1,0 +1,16 @@
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\bin\Debug\net8.0-windows\Konverter_jarak.exe
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\bin\Debug\net8.0-windows\Konverter_jarak.deps.json
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\bin\Debug\net8.0-windows\Konverter_jarak.runtimeconfig.json
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\bin\Debug\net8.0-windows\Konverter_jarak.dll
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\bin\Debug\net8.0-windows\Konverter_jarak.pdb
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\Konverter_jarak.Form1.resources
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\Konverter_jarak.csproj.GenerateResource.cache
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\Konverter_jarak.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\Konverter_jarak.AssemblyInfoInputs.cache
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\Konverter_jarak.AssemblyInfo.cs
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\Konverter_jarak.csproj.CoreCompileInputs.cache
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\Konverter_jarak.dll
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\refint\Konverter_jarak.dll
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\Konverter_jarak.pdb
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\Konverter_jarak.genruntimeconfig.cache
+C:\Users\Axioo Pongo\source\repos\Konverter_jarak\obj\Debug\net8.0-windows\ref\Konverter_jarak.dll
